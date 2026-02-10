@@ -17,7 +17,7 @@ Sou Analista de Dados com formação em Direito, focado em transformar dados e p
 
 ## 📊 Projetos em destaque
 - 📁 Sistema de gestão de restaurante (SQL)
-- 📊 Dashboard de matrículas escolares
+- 📊 Sales Prediction
 - ⚙️ Gerador de Formulários PCJ (Python)
 
 ## 📫 Contato

@@ -21,5 +21,6 @@ Sou Analista de Dados com formação em Direito, focado em transformar dados e p
 - ⚙️ Gerador de Formulários PCJ (Python)
 
 ## 📫 Contato
-- LinkedIn: …
-- Email: …
+- LinkedIn: www.linkedin.com/in/jorge-eduardo-andrade
+- Email: jorge21997958838@gmail.com
+- wpp: 21 9 97958838

@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Jorge
 
-<!--
-**xsnow731/xsnow731** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou Analista de Dados com formação em Direito, focado em transformar dados e processos jurídicos/imobiliários em decisões claras.
 
-Here are some ideas to get you started:
+## 🧠 O que eu faço
+- Análise de dados (Excel, SQL, Power BI)
+- Automação de relatórios e processos
+- Dashboards gerenciais
+- Soluções híbridas: Direito + Dados
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias
+- SQL (MySQL)
+- Excel / Google Sheets
+- Power BI
+- Python (automação, scripts)
+- Git & GitHub
+
+## 📊 Projetos em destaque
+- 📁 Sistema de gestão de restaurante (SQL)
+- 📊 Dashboard de matrículas escolares
+- ⚙️ Gerador de Formulários PCJ (Python)
+
+## 📫 Contato
+- LinkedIn: …
+- Email: …
